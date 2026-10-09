@@ -108,9 +108,7 @@ State Telangana
 
 District Wanaparthy
 
-Block Basin/Sub
-Basin/Watershed
-Please refer to
+Block Basin/Sub Basin/Watershed Please refer to
 http://cgwb.gov.in/watershed/basinsindia.html
 
 Lat. & Longitude 16.299513 N & 77.923293 E
@@ -180,7 +178,84 @@ Effluent Treatment Plant (ETP). This tank was also constructed in the year 2022 
 m × 45 m × 3.5 m (L × W × D), with a total storage capacity of approximately 10,230 m³. The collected
 rainwater is utilized for industrial and auxiliary purposes within the plant.
 _________
+ISSUANCE DATE: 09/10/2026
 
+QTY: 3706423
+
+MP-01 : 2014-2025
+__________
+Serial Number: 0001-000001-305443-UWR-RoU-IN-587-01012014-31122014
+
+Vintage Year: 2014
+
+Quantity: 305443
+______________
+Serial Number: 0001-305444-604202-UWR-RoU-IN-587-01012015-31122015
+
+Vintage Year: 2015
+
+Quantity: 298759
+________________
+Serial Number: 0001-604203-846135-UWR-RoU-IN-587-01012016-31122016
+
+Vintage Year: 2016
+
+Quantity: 241933
+____________
+Serial Number: 0001-846136-1077618-UWR-RoU-IN-587-01012017-31122017
+
+Vintage Year: 2017
+
+Quantity: 231483
+______________
+Serial Number: 0001-1077619-1265523-UWR-RoU-IN-587-01012018-31122018
+
+Vintage Year: 2018
+
+Quantity: 187905
+______________
+Serial Number: 0001-1265524-1446722-UWR-RoU-IN-587-01012019-31122019
+
+Vintage Year: 2019
+
+Quantity: 181199
+_____________
+Serial Number: 0001-1446723-1779349-UWR-RoU-IN-587-01012020-31122020
+
+Vintage Year: 2020
+
+Quantity: 332627
+_____________
+Serial Number: 0001-1779350-2023594-UWR-RoU-IN-587-01012021-31122021
+
+Vintage Year: 2021
+
+Quantity: 244245
+______________
+Serial Number: 0001-2023595-2523904-UWR-RoU-IN-587-01012022-31122022
+
+Vintage Year: 2022
+
+Quantity: 500310
+_______________
+Serial Number: 0001-2523905-2879168-UWR-RoU-IN-587-01012023-31122023
+
+Vintage Year: 2023
+
+Quantity: 355264
+_________________
+Serial Number: 0001-2879169-3256044-UWR-RoU-IN-587-01012024-31122024
+
+Vintage Year: 2024
+
+Quantity: 376876
+___________
+Serial Number: 0001-33256045-3706425-UWR-RoU-IN-587-01012025-31122025
+
+Vintage Year: 2025
+
+Quantity: 450381
+_____________
 
 
 
